@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 5e3dc561e145e4e27b178c11fd352ec7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2071798490681169517
+    second: ForestSweepGust_0
+  - first:
+      213: -8036193807654861607
+    second: ForestSweepGust_1
+  - first:
+      213: 4591113558778133454
+    second: ForestSweepGust_2
+  - first:
+      213: -4691624314044696222
+    second: ForestSweepGust_3
+  - first:
+      213: 8397275372949413397
+    second: ForestSweepGust_4
+  - first:
+      213: 3150707986804299058
+    second: ForestSweepGust_5
+  - first:
+      213: 4113777244893181370
+    second: ForestSweepGust_6
+  - first:
+      213: 4328170114749006930
+    second: ForestSweepGust_7
+  - first:
+      213: -1490633056130086731
+    second: ForestSweepGust_8
+  - first:
+      213: -1386524348569119568
+    second: ForestSweepGust_9
+  - first:
+      213: 5583872315936968984
+    second: ForestSweepGust_10
+  - first:
+      213: 6445772926049998348
+    second: ForestSweepGust_11
+  - first:
+      213: 356151470270543281
+    second: ForestSweepGust_12
+  - first:
+      213: 4033110017874324395
+    second: ForestSweepGust_13
+  - first:
+      213: 2353518466223706473
+    second: ForestSweepGust_14
+  - first:
+      213: 6941437685802088139
+    second: ForestSweepGust_15
+  - first:
+      213: -6402293257031723020
+    second: ForestSweepGust_16
+  - first:
+      213: -8838861126173031595
+    second: ForestSweepGust_17
+  - first:
+      213: -7155300852150814182
+    second: ForestSweepGust_18
+  - first:
+      213: -4066028067998978043
+    second: ForestSweepGust_19
+  - first:
+      213: 3216812886259825367
+    second: ForestSweepGust_20
+  - first:
+      213: -7472553669683189522
+    second: ForestSweepGust_21
+  - first:
+      213: 6488161122263648627
+    second: ForestSweepGust_22
+  - first:
+      213: 6459489318948066450
+    second: ForestSweepGust_23
+  - first:
+      213: 1206050209031317198
+    second: ForestSweepGust_24
+  - first:
+      213: 5970972795177208153
+    second: ForestSweepGust_25
+  - first:
+      213: 372063159021043559
+    second: ForestSweepGust_26
+  - first:
+      213: -1805354742562419565
+    second: ForestSweepGust_27
+  - first:
+      213: 4786260133782232589
+    second: ForestSweepGust_28
+  - first:
+      213: -5194693332494420896
+    second: ForestSweepGust_29
+  - first:
+      213: -5750999412793625778
+    second: ForestSweepGust_30
+  - first:
+      213: 4362109015519292624
+    second: ForestSweepGust_31
+  - first:
+      213: 3410806287059010074
+    second: ForestSweepGust_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ForestSweepGust_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 178
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39922c4ef3e7f33e0800000000000000
+      internalID: -2071798490681169517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 91
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4c98c3f44b97090800000000000000
+      internalID: -8036193807654861607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_2
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 91
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb337af479e6bf30800000000000000
+      internalID: 4591113558778133454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_3
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 2
+        width: 96
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269b7cd2b8004eeb0800000000000000
+      internalID: -4691624314044696222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1
+        width: 85
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e19c5067d198470800000000000000
+      internalID: 8397275372949413397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_5
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 90
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235d478883099bb20800000000000000
+      internalID: 3150707986804299058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_6
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 20
+        width: 132
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab571f6cb92171930800000000000000
+      internalID: 4113777244893181370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_7
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 7
+        width: 80
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2548319a9cfb01c30800000000000000
+      internalID: 4328170114749006930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_8
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 104
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b849e61225305be0800000000000000
+      internalID: -1490633056130086731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_9
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 89
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b49b1b737312cce0800000000000000
+      internalID: -1386524348569119568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_10
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 72
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8119f866946ed7d40800000000000000
+      internalID: 5583872315936968984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_11
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 77
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c065a08335cf37950800000000000000
+      internalID: 6445772926049998348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_12
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 70
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b575bf00ed41f400800000000000000
+      internalID: 356151470270543281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 64
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babe773613c78f730800000000000000
+      internalID: 4033110017874324395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_14
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 69
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9611697539069a020800000000000000
+      internalID: 2353518466223706473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_15
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 69
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc63eb44cc0f45060800000000000000
+      internalID: 6941437685802088139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_16
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 62
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7deba143c7627a0800000000000000
+      internalID: -6402293257031723020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_17
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 49
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5538273d2ae065580800000000000000
+      internalID: -8838861126173031595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_18
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 61
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a308e09c343bc90800000000000000
+      internalID: -7155300852150814182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_19
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 61
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5003720d3019297c0800000000000000
+      internalID: -4066028067998978043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_20
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 41
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da7a62d64a64ac20800000000000000
+      internalID: 3216812886259825367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_21
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 46
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8ed7957082c4890800000000000000
+      internalID: -7472553669683189522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_22
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 38
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379460a3a249a0a50800000000000000
+      internalID: 6488161122263648627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_23
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 41
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294545ecf47b4a950800000000000000
+      internalID: 6459489318948066450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_24
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 26
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6e8927640ccb010800000000000000
+      internalID: 1206050209031317198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_25
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 28
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9590f042f182dd250800000000000000
+      internalID: 5970972795177208153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_26
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 16
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f757bc875d92500800000000000000
+      internalID: 372063159021043559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_27
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 14
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c00044d6712f6e0800000000000000
+      internalID: -1805354742562419565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_28
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 2
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e14b4ab363c6240800000000000000
+      internalID: 4786260133782232589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_29
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 6
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064749fcfedb8e7b0800000000000000
+      internalID: -5194693332494420896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_30
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 7
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43b4f011885030b0800000000000000
+      internalID: -5750999412793625778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_31
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 2
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc6e85c903598c30800000000000000
+      internalID: 4362109015519292624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestSweepGust_32
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 7
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1242d13f3e955f20800000000000000
+      internalID: 3410806287059010074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ForestSweepGust_0: -2071798490681169517
+      ForestSweepGust_1: -8036193807654861607
+      ForestSweepGust_10: 5583872315936968984
+      ForestSweepGust_11: 6445772926049998348
+      ForestSweepGust_12: 356151470270543281
+      ForestSweepGust_13: 4033110017874324395
+      ForestSweepGust_14: 2353518466223706473
+      ForestSweepGust_15: 6941437685802088139
+      ForestSweepGust_16: -6402293257031723020
+      ForestSweepGust_17: -8838861126173031595
+      ForestSweepGust_18: -7155300852150814182
+      ForestSweepGust_19: -4066028067998978043
+      ForestSweepGust_2: 4591113558778133454
+      ForestSweepGust_20: 3216812886259825367
+      ForestSweepGust_21: -7472553669683189522
+      ForestSweepGust_22: 6488161122263648627
+      ForestSweepGust_23: 6459489318948066450
+      ForestSweepGust_24: 1206050209031317198
+      ForestSweepGust_25: 5970972795177208153
+      ForestSweepGust_26: 372063159021043559
+      ForestSweepGust_27: -1805354742562419565
+      ForestSweepGust_28: 4786260133782232589
+      ForestSweepGust_29: -5194693332494420896
+      ForestSweepGust_3: -4691624314044696222
+      ForestSweepGust_30: -5750999412793625778
+      ForestSweepGust_31: 4362109015519292624
+      ForestSweepGust_32: 3410806287059010074
+      ForestSweepGust_4: 8397275372949413397
+      ForestSweepGust_5: 3150707986804299058
+      ForestSweepGust_6: 4113777244893181370
+      ForestSweepGust_7: 4328170114749006930
+      ForestSweepGust_8: -1490633056130086731
+      ForestSweepGust_9: -1386524348569119568
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

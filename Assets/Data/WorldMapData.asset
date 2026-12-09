@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5391f7ebe7ed432bad72ea38da258e9, type: 3}
+  m_Name: WorldMapData
+  m_EditorClassIdentifier: Assembly-CSharp::WorldMapData
+  worlds:
+  - displayName: Burnt in Ashes
+    sceneName: Level_01
+    requires: 
+  - displayName: Leaf Me Alone
+    sceneName: ForestSub1
+    requires: 
+  - displayName: Ruined It
+    sceneName: ForestSub2
+    requires: ForestSub1
+  - displayName: Root of All Evil
+    sceneName: ForestBoss
+    requires: ForestSub2
+  - displayName: Cold Feet
+    sceneName: IceSub1
+    requires: 
+  - displayName: Brain Freeze
+    sceneName: IceSub2
+    requires: IceSub1
+  - displayName: Absolute Zero
+    sceneName: IceBoss
+    requires: IceSub2
+  - displayName: Out of Thin Air
+    sceneName: AirSub1
+    requires: 
+  - displayName: Winging It
+    sceneName: AirSub2
+    requires: AirSub1
+  - displayName: Castle in the Air
+    sceneName: AirBoss
+    requires: AirSub2
+  - displayName: Low Heat
+    sceneName: LavaSub1
+    requires: 
+  - displayName: Medium Rare
+    sceneName: LavaSub2
+    requires: LavaSub1
+  - displayName: Well Done
+    sceneName: LavaBoss
+    requires: LavaSub2

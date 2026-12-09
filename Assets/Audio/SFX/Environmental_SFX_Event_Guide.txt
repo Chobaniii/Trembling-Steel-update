@@ -1,0 +1,548 @@
+TREMBLING STEEL - ENVIRONMENTAL SFX & AMBIENCE EVENT GUIDE
+==========================================================
+Assets/Audio/SFX/Environment/{Battlefield,Forest,Ice,Air,Lava,Castle,Cave,Ambience}/   62 WAV files, 48 kHz, 16-bit PCM
+One-shots: mono except the stereo accents (cave echo, thunder, geyser eruption, castle room accent, stone resonance, cave resonance). Ambience: 8 stereo seamless loops, 60.000 s each.
+Note: the Cave/ folder holds extra one-shots (environment_cave_drip x3, environment_cave_resonance_accent) that were not in the requested list; delete them if unused.
+
+UNITY IMPORT SETTINGS
+---------------------
+- Ambience loops (60 s, ~11.5 MB each as PCM): Load Type = Streaming, Compression Format = Vorbis, Quality ~70; if a gap is audible at the loop point on a target platform, switch to ADPCM or PCM with Compressed In Memory. Sample Rate Setting = Preserve. Force To Mono = off. Preload Audio Data off for non-current scenes. AudioSource.loop = true, spatialBlend 0 (2D).
+- One-shots (< 3.5 s): Load Type = Decompress On Load, Compression = ADPCM (or PCM for the sharpest transients: ice crack/shatter, crust crack/collapse, geyser eruption), Preload Audio Data on. Force To Mono = off (mono files are already mono). Sample Rate Setting = Preserve.
+- Ambience loops carry no loop-point metadata: the whole file is the loop (start = 0, end = last sample). The seam is baked (equal-power crossfade of the bed, periodic drones, circularly wrapped details), so no Unity loop markers are needed. The manifest lists loop start/end for every loop.
+- Mixer: groups SFX_Ambience (loops), SFX_Env_Local (one-shots with 3D position), SFX_Env_Warnings (icicle/lava/crumble warnings; keep these 2-3 dB above ambient so they stay readable). Duck ambience 2-3 dB when music is at full level; the ambience is already designed to sit 30-38 dB below full scale.
+- Scene transitions: crossfade ambience loops over 3 s (2-4 s; use equal-power), start the new loop at a random offset (AudioSource.time) to avoid a perceptible start point; layering two loops (e.g. cave + ice) is fine at 0.7/0.5.
+- Randomized one-shots: use a timer per emitter with the interval below, jitter +-25%, pitch 0.94-1.06, volume 0.8-1.0 x the listed volume, shuffle-bag for variation sets; cap simultaneous environmental one-shots at 4 and cull the farthest.
+- Warnings (icicle tremble, lava warning rumble, geyser warning, crust crack): drive gameplay timing from the clip length (lead time = the clip duration to the danger frame) so audio and hazard line up; do not pitch these more than +-3%.
+
+AMBIENCE LOOPS
+==============
+
+AMBIENCE_BATTLEFIELD_LOOP
+-------------------------
+File:        ambience_battlefield_loop.wav   [Environment/Ambience/, 60.000 s, stereo]
+Scene:       Battlefield stages (ruined battlefield)
+Volume:      0.7 (relative to the file level; file is already quiet, about -32..-38 dBFS RMS)
+Loops:       YES - seamless (loop start 0 s, loop end 60.000 (sample 2880000))
+Spatial:     2D (spatialBlend 0), stereo as authored
+Randomization: none for the loop itself; random start offset on scene entry
+Crossfade:   3 s (2-4 s) when changing scenes; fade-in 1.5 s on scene load
+
+AMBIENCE_FOREST_LOOP
+--------------------
+File:        ambience_forest_loop.wav   [Environment/Ambience/, 60.000 s, stereo]
+Scene:       Forest ruins stages
+Volume:      0.7 (relative to the file level; file is already quiet, about -32..-38 dBFS RMS)
+Loops:       YES - seamless (loop start 0 s, loop end 60.000 (sample 2880000))
+Spatial:     2D (spatialBlend 0), stereo as authored
+Randomization: none for the loop itself; random start offset on scene entry
+Crossfade:   3 s (2-4 s) when changing scenes; fade-in 1.5 s on scene load
+
+AMBIENCE_ICE_LOOP
+-----------------
+File:        ambience_ice_loop.wav   [Environment/Ambience/, 60.000 s, stereo]
+Scene:       Frozen caves / ice stages
+Volume:      0.7 (relative to the file level; file is already quiet, about -32..-38 dBFS RMS)
+Loops:       YES - seamless (loop start 0 s, loop end 60.000 (sample 2880000))
+Spatial:     2D (spatialBlend 0), stereo as authored
+Randomization: none for the loop itself; random start offset on scene entry
+Crossfade:   3 s (2-4 s) when changing scenes; fade-in 1.5 s on scene load
+
+AMBIENCE_SKY_LOOP
+-----------------
+File:        ambience_sky_loop.wav   [Environment/Ambience/, 60.000 s, stereo]
+Scene:       Floating sky island stages
+Volume:      0.75 (relative to the file level; file is already quiet, about -32..-38 dBFS RMS)
+Loops:       YES - seamless (loop start 0 s, loop end 60.000 (sample 2880000))
+Spatial:     2D (spatialBlend 0), stereo as authored
+Randomization: none for the loop itself; random start offset on scene entry
+Crossfade:   3 s (2-4 s) when changing scenes; fade-in 1.5 s on scene load
+
+AMBIENCE_LAVA_LOOP
+------------------
+File:        ambience_lava_loop.wav   [Environment/Ambience/, 60.000 s, stereo]
+Scene:       Lava stages
+Volume:      0.8 (relative to the file level; file is already quiet, about -32..-38 dBFS RMS)
+Loops:       YES - seamless (loop start 0 s, loop end 60.000 (sample 2880000))
+Spatial:     2D (spatialBlend 0), stereo as authored
+Randomization: none for the loop itself; random start offset on scene entry
+Crossfade:   3 s (2-4 s) when changing scenes; fade-in 1.5 s on scene load
+
+AMBIENCE_CASTLE_LOOP
+--------------------
+File:        ambience_castle_loop.wav   [Environment/Ambience/, 60.000 s, stereo]
+Scene:       Castle interiors
+Volume:      0.7 (relative to the file level; file is already quiet, about -32..-38 dBFS RMS)
+Loops:       YES - seamless (loop start 0 s, loop end 60.000 (sample 2880000))
+Spatial:     2D (spatialBlend 0), stereo as authored
+Randomization: none for the loop itself; random start offset on scene entry
+Crossfade:   3 s (2-4 s) when changing scenes; fade-in 1.5 s on scene load
+
+AMBIENCE_CAVE_LOOP
+------------------
+File:        ambience_cave_loop.wav   [Environment/Ambience/, 60.000 s, stereo]
+Scene:       Cave stages (generic dark caves)
+Volume:      0.7 (relative to the file level; file is already quiet, about -32..-38 dBFS RMS)
+Loops:       YES - seamless (loop start 0 s, loop end 60.000 (sample 2880000))
+Spatial:     2D (spatialBlend 0), stereo as authored
+Randomization: none for the loop itself; random start offset on scene entry
+Crossfade:   3 s (2-4 s) when changing scenes; fade-in 1.5 s on scene load
+
+AMBIENCE_WORLDMAP_LOOP
+----------------------
+File:        ambience_worldmap_loop.wav   [Environment/Ambience/, 60.000 s, stereo]
+Scene:       World map scene
+Volume:      0.6 (relative to the file level; file is already quiet, about -32..-38 dBFS RMS)
+Loops:       YES - seamless (loop start 0 s, loop end 60.000 (sample 2880000))
+Spatial:     2D (spatialBlend 0), stereo as authored
+Randomization: none for the loop itself; random start offset on scene entry
+Crossfade:   3 s (2-4 s) when changing scenes; fade-in 1.5 s on scene load
+
+ONE-SHOT EVENTS
+===============
+
+ENVIRONMENT_BATTLEFIELD_ASH_GUST
+--------------------------------
+Files:        environment_battlefield_ash_gust.wav   [Environment/Battlefield/, 2.15-2.15 s, mono]
+Event/scene:  Battlefield stages: ambient random timer, or entering a wind-zone trigger
+Volume:       0.5
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is)
+Randomize:    25-60 s random, no repeat within 2 plays
+Crossfade:    n/a
+
+ENVIRONMENT_BATTLEFIELD_RUIN_WIND
+---------------------------------
+Files:        environment_battlefield_ruin_wind.wav   [Environment/Battlefield/, 2.75-2.75 s, mono]
+Event/scene:  Battlefield: near ruined structures / gaps (emitter on ruin props) or random timer
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    20-45 s per emitter
+Crossfade:    n/a
+
+ENVIRONMENT_BATTLEFIELD_CROW_DISTANT
+------------------------------------
+Files:        environment_battlefield_crow_distant.wav   [Environment/Battlefield/, 1.64-1.64 s, mono]
+Event/scene:  Battlefield: distant ambient detail; place the emitter off-screen at 15-25 units
+Volume:       0.35
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    30-75 s random (never in the first 10 s of a scene)
+Crossfade:    n/a
+
+ENVIRONMENT_BATTLEFIELD_EMBER_BURN
+----------------------------------
+Files:        environment_battlefield_ember_burn.wav   [Environment/Battlefield/, 1.30-1.30 s, mono]
+Event/scene:  Battlefield: on burning props / ember emitters, or ambient timer
+Volume:       0.4
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    8-20 s per emitter
+Crossfade:    n/a
+
+ENVIRONMENT_BATTLEFIELD_METAL_DEBRIS
+------------------------------------
+Files:        environment_battlefield_metal_debris.wav   [Environment/Battlefield/, 1.62-1.62 s, mono]
+Event/scene:  Battlefield: debris props when the player passes, or ambient timer
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    15-40 s
+Crossfade:    n/a
+
+ENVIRONMENT_BATTLEFIELD_BANNER_FLAP
+-----------------------------------
+Files:        environment_battlefield_banner_flap.wav   [Environment/Battlefield/, 1.67-1.67 s, mono]
+Event/scene:  Battlefield: on a broken-banner prop (loop-by-timer) or when the player approaches
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    10-25 s per prop
+Crossfade:    n/a
+
+ENVIRONMENT_BATTLEFIELD_STONE_FALL_SMALL
+----------------------------------------
+Files:        environment_battlefield_stone_fall_small.wav   [Environment/Battlefield/, 0.52-0.52 s, mono]
+Event/scene:  Battlefield/ruins: small stone falls from ruin props (ambient timer or when the player moves near)
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    12-30 s
+Crossfade:    n/a
+
+ENVIRONMENT_FOREST_LEAVES_MOVE
+------------------------------
+Files:        environment_forest_leaves_move.wav   [Environment/Forest/, 2.16-2.16 s, mono]
+Event/scene:  Forest: ambient timer, or the player passing foliage props
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    6-15 s
+Crossfade:    n/a
+
+ENVIRONMENT_FOREST_WIND
+-----------------------
+Files:        environment_forest_wind.wav   [Environment/Forest/, 2.95-2.95 s, mono]
+Event/scene:  Forest: ambient wind swell timer
+Volume:       0.5
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is)
+Randomize:    20-50 s
+Crossfade:    n/a
+
+ENVIRONMENT_FOREST_INSECT_BIRD_DISTANT
+--------------------------------------
+Files:        environment_forest_insect_bird_distant.wav   [Environment/Forest/, 1.64-1.64 s, mono]
+Event/scene:  Forest: distant creature detail (off-screen emitter)
+Volume:       0.35
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    10-30 s random
+Crossfade:    n/a
+
+ENVIRONMENT_FOREST_RUIN_STONE_FALL
+----------------------------------
+Files:        environment_forest_ruin_stone_fall.wav   [Environment/Forest/, 1.47-1.47 s, mono]
+Event/scene:  Forest ruins: stone falls from ruin props (ambient timer or near-player trigger)
+Volume:       0.6
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    30-70 s
+Crossfade:    n/a
+
+ENVIRONMENT_FOREST_THORN_MOVE
+-----------------------------
+Files:        environment_forest_thorn_move.wav   [Environment/Forest/, 1.07-1.07 s, mono]
+Event/scene:  Forest: thorn hazard props, ambient motion
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    10-25 s per prop
+Crossfade:    n/a
+
+ENVIRONMENT_FOREST_MUSHROOM_MOVE
+--------------------------------
+Files:        environment_forest_mushroom_move.wav   [Environment/Forest/, 0.90-0.90 s, mono]
+Event/scene:  Forest: mushroom props / spore ambience
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    12-30 s per prop
+Crossfade:    n/a
+
+ENVIRONMENT_FOREST_CAVE_ECHO_ACCENT
+-----------------------------------
+Files:        environment_forest_cave_echo_accent.wav   [Environment/Forest/, 1.89-1.89 s, stereo]
+Event/scene:  Forest: cave-mouth or ruin-interior accent; echo from a distant source
+Volume:       0.4
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is) (stereo accent)
+Randomize:    40-90 s
+Crossfade:    n/a
+
+ENVIRONMENT_ICE_CRACK
+---------------------
+Files:        environment_ice_crack.wav   [Environment/Ice/, 1.30-1.30 s, mono]
+Event/scene:  Ice stages: ambient cracking, or fragile-ice platform stress (loud variant only for gameplay hazards)
+Volume:       0.6
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    20-50 s (ambient)
+Crossfade:    n/a
+
+ENVIRONMENT_ICE_SLIDE
+---------------------
+Files:        environment_ice_slide.wav   [Environment/Ice/, 1.39-1.39 s, mono]
+Event/scene:  Ice: player slides on ice (movement state) or ambient sliding props
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    per slide start, min 0.4 s
+Crossfade:    n/a
+
+ENVIRONMENT_ICE_WIND_BURST
+--------------------------
+Files:        environment_ice_wind_burst.wav   [Environment/Ice/, 1.28-1.28 s, mono]
+Event/scene:  Ice: ambient cold gust timer
+Volume:       0.5
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is)
+Randomize:    15-40 s
+Crossfade:    n/a
+
+ENVIRONMENT_ICE_ICICLE_TREMBLE
+------------------------------
+Files:        environment_ice_icicle_tremble.wav   [Environment/Ice/, 1.30-1.30 s, mono]
+Event/scene:  Ice: icicle warning, play ~1.3 s before the icicle falls (the gameplay trigger point)
+Volume:       0.7
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    once per icicle
+Crossfade:    n/a
+
+ENVIRONMENT_ICE_ICICLE_FALL
+---------------------------
+Files:        environment_ice_icicle_fall.wav   [Environment/Ice/, 0.70-0.70 s, mono]
+Event/scene:  Ice: icicle detaches and falls
+Volume:       0.7
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    once per icicle
+Crossfade:    n/a
+
+ENVIRONMENT_ICE_SHATTER
+-----------------------
+Files:        environment_ice_shatter.wav   [Environment/Ice/, 0.94-0.94 s, mono]
+Event/scene:  Ice: icicle/ice block breaks
+Volume:       0.8
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    once per break, min 0.1 s
+Crossfade:    n/a
+
+ENVIRONMENT_ICE_SNOW_MOVE
+-------------------------
+Files:        environment_ice_snow_move.wav   [Environment/Ice/, 1.50-1.50 s, mono]
+Event/scene:  Ice/snow: snow clumps fall or the player passes snow props; ambient timer
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    8-20 s
+Crossfade:    n/a
+
+ENVIRONMENT_WIND_GUST
+---------------------
+Files:        environment_wind_gust_01..05.wav (5 clips)   [Environment/Air/, 1.23-2.37 s, mono]
+Event/scene:  Sky islands (and other open areas): ambient gust timer; 5 clips, shuffle-bag
+Volume:       0.6
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is)
+Randomize:    10-30 s; never the same clip twice in a row
+Crossfade:    n/a
+
+ENVIRONMENT_AIR_UPDRAFT
+-----------------------
+Files:        environment_air_updraft.wav   [Environment/Air/, 2.15-2.15 s, mono]
+Event/scene:  Sky: entering an updraft zone (start with the zone trigger)
+Volume:       0.7
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    per zone entry, min 1 s
+Crossfade:    n/a
+
+ENVIRONMENT_AIR_CLOUD_PUFF
+--------------------------
+Files:        environment_air_cloud_puff.wav   [Environment/Air/, 1.00-1.00 s, mono]
+Event/scene:  Sky: cloud platforms dissolve/appear, or ambient detail near cloud props
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    15-40 s
+Crossfade:    n/a
+
+ENVIRONMENT_AIR_FLOATING_ROCK
+-----------------------------
+Files:        environment_air_floating_rock.wav   [Environment/Air/, 1.96-1.96 s, mono]
+Event/scene:  Sky: floating-rock platforms drifting (ambient timer or platform move start)
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    12-30 s per platform
+Crossfade:    n/a
+
+ENVIRONMENT_AIR_PRESSURE_BURST
+------------------------------
+Files:        environment_air_pressure_burst.wav   [Environment/Air/, 0.68-0.68 s, mono]
+Event/scene:  Sky: pressure/air burst hazards or vents
+Volume:       0.7
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    per burst, min 0.3 s
+Crossfade:    n/a
+
+ENVIRONMENT_AIR_THUNDER_DISTANT
+-------------------------------
+Files:        environment_air_thunder_distant.wav   [Environment/Air/, 3.12-3.12 s, stereo]
+Event/scene:  Sky: ambient storm accent (stereo)
+Volume:       0.5
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is)
+Randomize:    45-120 s; never twice within 30 s
+Crossfade:    n/a
+
+ENVIRONMENT_LAVA_BUBBLE
+-----------------------
+Files:        environment_lava_bubble_01..05.wav (5 clips)   [Environment/Lava/, 0.45-0.77 s, mono]
+Event/scene:  Lava stages: bubbling emitters on lava pools; 5 clips, shuffle-bag
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    1.5-5 s per pool (random)
+Crossfade:    n/a
+
+ENVIRONMENT_LAVA_WARNING_RUMBLE
+-------------------------------
+Files:        environment_lava_warning_rumble.wav   [Environment/Lava/, 2.50-2.50 s, mono]
+Event/scene:  Lava: rising-lava / eruption warning; play ~2.5 s before the hazard changes state
+Volume:       0.8
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is)
+Randomize:    once per hazard cycle
+Crossfade:    n/a
+
+ENVIRONMENT_LAVA_RISE
+---------------------
+Files:        environment_lava_rise.wav   [Environment/Lava/, 2.50-2.50 s, mono]
+Event/scene:  Lava: lava level starts rising
+Volume:       0.8
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is) or P3 at the lava
+Randomize:    once per rise
+Crossfade:    n/a
+
+ENVIRONMENT_LAVA_SINK
+---------------------
+Files:        environment_lava_sink.wav   [Environment/Lava/, 2.60-2.60 s, mono]
+Event/scene:  Lava: lava level starts sinking
+Volume:       0.7
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is) or P3 at the lava
+Randomize:    once per sink
+Crossfade:    n/a
+
+ENVIRONMENT_LAVA_GEYSER_WARNING
+-------------------------------
+Files:        environment_lava_geyser_warning.wav   [Environment/Lava/, 2.20-2.20 s, mono]
+Event/scene:  Lava: geyser telegraph; play ~2.0 s before the eruption
+Volume:       0.8
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    once per eruption cycle
+Crossfade:    n/a
+
+ENVIRONMENT_LAVA_GEYSER_ERUPTION
+--------------------------------
+Files:        environment_lava_geyser_eruption.wav   [Environment/Lava/, 2.59-2.59 s, stereo]
+Event/scene:  Lava: geyser erupts (damage frame, stereo)
+Volume:       0.9
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units (keep >= 0.5 blend to retain width cue)
+Randomize:    once per eruption
+Crossfade:    n/a
+
+ENVIRONMENT_LAVA_CRUST_CRACK
+----------------------------
+Files:        environment_lava_crust_crack.wav   [Environment/Lava/, 1.30-1.30 s, mono]
+Event/scene:  Lava: crumbling crust warning; play when the player steps on cracking crust (~1.3 s before collapse)
+Volume:       0.7
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    once per crust piece
+Crossfade:    n/a
+
+ENVIRONMENT_LAVA_CRUST_COLLAPSE
+-------------------------------
+Files:        environment_lava_crust_collapse.wav   [Environment/Lava/, 2.20-2.20 s, mono]
+Event/scene:  Lava: crust collapses (the frame it becomes non-solid)
+Volume:       0.9
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    once per crust piece
+Crossfade:    n/a
+
+ENVIRONMENT_LAVA_SMOKE_BURST
+----------------------------
+Files:        environment_lava_smoke_burst.wav   [Environment/Lava/, 1.20-1.20 s, mono]
+Event/scene:  Lava: smoke/vent puffs (ambient timer or vent props)
+Volume:       0.6
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    6-18 s per vent
+Crossfade:    n/a
+
+ENVIRONMENT_LAVA_EMBER_FALL
+---------------------------
+Files:        environment_lava_ember_fall.wav   [Environment/Lava/, 1.10-1.10 s, mono]
+Event/scene:  Lava: falling ember particle emitters (sparse)
+Volume:       0.4
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    4-12 s
+Crossfade:    n/a
+
+ENVIRONMENT_CASTLE_ROOM_ACCENT
+------------------------------
+Files:        environment_castle_room_accent.wav   [Environment/Castle/, 3.39-3.39 s, stereo]
+Event/scene:  Castle interiors: distant room accent (stereo)
+Volume:       0.4
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is)
+Randomize:    40-90 s
+Crossfade:    n/a
+
+ENVIRONMENT_CASTLE_STONE_RESONANCE
+----------------------------------
+Files:        environment_castle_stone_resonance.wav   [Environment/Castle/, 3.33-3.33 s, stereo]
+Event/scene:  Castle: entering large halls (once per room) or rare ambient accent (stereo)
+Volume:       0.4
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is)
+Randomize:    60-120 s
+Crossfade:    n/a
+
+ENVIRONMENT_CASTLE_WINDOW_WIND_DISTANT
+--------------------------------------
+Files:        environment_castle_window_wind_distant.wav   [Environment/Castle/, 3.17-3.17 s, mono]
+Event/scene:  Castle: near windows or ambient timer
+Volume:       0.4
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    20-50 s
+Crossfade:    n/a
+
+ENVIRONMENT_CASTLE_CHAIN_BANNER_MOVE
+------------------------------------
+Files:        environment_castle_chain_banner_move.wav   [Environment/Castle/, 1.95-1.95 s, mono]
+Event/scene:  Castle: loose chain/banner props
+Volume:       0.5
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    15-40 s per prop
+Crossfade:    n/a
+
+ENVIRONMENT_CASTLE_STONE_CREAK_DISTANT
+--------------------------------------
+Files:        environment_castle_stone_creak_distant.wav   [Environment/Castle/, 2.84-2.84 s, mono]
+Event/scene:  Castle: ambient distant creak
+Volume:       0.4
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is)
+Randomize:    25-60 s
+Crossfade:    n/a
+
+ENVIRONMENT_CAVE_DRIP
+---------------------
+Files:        environment_cave_drip_01..03.wav (3 clips)   [Environment/Cave/, 1.52-1.58 s, mono]
+Event/scene:  Cave/ice caves: water drip emitters; 3 clips, shuffle-bag (extra file)
+Volume:       0.4
+Loops:        No
+Spatial:      3D at an emitter in the scene, spatialBlend 0.7-0.9, linear rolloff ~5-25 units
+Randomize:    2-7 s per emitter (random)
+Crossfade:    n/a
+
+ENVIRONMENT_CAVE_RESONANCE_ACCENT
+---------------------------------
+Files:        environment_cave_resonance_accent.wav   [Environment/Cave/, 2.69-2.69 s, stereo]
+Event/scene:  Cave: occasional low resonance accent (stereo, extra file)
+Volume:       0.4
+Loops:        No
+Spatial:      wide/ambient: 2D, spatialBlend 0-0.3 (use the stereo image as is)
+Randomize:    40-100 s
+Crossfade:    n/a
+
+BUILD NOTES
+-----------
+- Generated deterministically by Tools/SFX/generate_environment_sfx.py (seeds in Environmental_SFX_Manifest.csv); QA: Tools/SFX/check_environment_sfx.py -> Environmental_SFX_QA_Report.csv.
+- Soundbox/Mirli and Earshot were unavailable offline: all wind, fire, ice, stone, lava, insect/bird and thunder textures are local procedural synthesis. Every file is marked 'placeholder' in the manifest; replace with licensed/recorded sources when available (priority: ambience beds, crow/bird/insect, thunder, lava bubbles).
+- No copyrighted recordings were used; there is no third-party material in any file.
+- Measurements do not replace human listening.

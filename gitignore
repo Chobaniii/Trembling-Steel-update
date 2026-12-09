@@ -1,0 +1,45 @@
+# Unity generated folders (rebuilt automatically when the project opens)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Builds: the assignment says not to include the built game
+/[Bb]uild/
+/[Bb]uilds/
+/Trembling Steel (Windows)/
+*.exe
+*.apk
+*.aab
+*.app
+*_BurstDebugInformation_DoNotShip/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Misc
+sysinfo.txt
+crashlytics-build.properties
+*.unitypackage
+.DS_Store
+Thumbs.db

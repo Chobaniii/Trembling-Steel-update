@@ -1,0 +1,3 @@
+# Normalize line endings so Mac and Windows pals don't fight over them.
+* text=auto
+*.png binary

@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 342aa6724da524f7fa6647377863a9fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8911033726006077092
+    second: WindboundHarpy_0
+  - first:
+      213: 208043546849930170
+    second: WindboundHarpy_1
+  - first:
+      213: -4955837625863346969
+    second: WindboundHarpy_2
+  - first:
+      213: -2240317920622686552
+    second: WindboundHarpy_3
+  - first:
+      213: 5342540173850919494
+    second: WindboundHarpy_4
+  - first:
+      213: 4191057107538631915
+    second: WindboundHarpy_5
+  - first:
+      213: 8233206211252951412
+    second: WindboundHarpy_6
+  - first:
+      213: 9021617340153989346
+    second: WindboundHarpy_7
+  - first:
+      213: 4695660162473712941
+    second: WindboundHarpy_8
+  - first:
+      213: -3944841469587732171
+    second: WindboundHarpy_9
+  - first:
+      213: 1281135441914958104
+    second: WindboundHarpy_10
+  - first:
+      213: 9888767052227995
+    second: WindboundHarpy_11
+  - first:
+      213: -7216231244962175318
+    second: WindboundHarpy_12
+  - first:
+      213: 2808149073247519771
+    second: WindboundHarpy_13
+  - first:
+      213: 2687192214681822500
+    second: WindboundHarpy_14
+  - first:
+      213: 393542675571093308
+    second: WindboundHarpy_15
+  - first:
+      213: -3747446041109870539
+    second: WindboundHarpy_16
+  - first:
+      213: -8319413459575430174
+    second: WindboundHarpy_17
+  - first:
+      213: -1083903126356045376
+    second: WindboundHarpy_18
+  - first:
+      213: -3766652856827969923
+    second: WindboundHarpy_19
+  - first:
+      213: 1922798561339019024
+    second: WindboundHarpy_20
+  - first:
+      213: -1337233875302723594
+    second: WindboundHarpy_21
+  - first:
+      213: 103013695866650955
+    second: WindboundHarpy_22
+  - first:
+      213: -1501765070478359941
+    second: WindboundHarpy_23
+  - first:
+      213: -8013007341577085657
+    second: WindboundHarpy_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WindboundHarpy_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 17
+        width: 1607
+        height: 906
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a62e1c06f95aab70800000000000000
+      internalID: 8911033726006077092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_1
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 904
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb6dcbe08e13e200800000000000000
+      internalID: 208043546849930170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_2
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 905
+        width: 56
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e466e9bfe3593bb0800000000000000
+      internalID: -4955837625863346969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 907
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aec75d88bac8e0e0800000000000000
+      internalID: -2240317920622686552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_4
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 908
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64243ac6bf3842a40800000000000000
+      internalID: 5342540173850919494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_5
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 729
+        width: 182
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec5730fb30a92a30800000000000000
+      internalID: 4191057107538631915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_6
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 792
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47995408d69324270800000000000000
+      internalID: 8233206211252951412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_7
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 749
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8026b1c29333d70800000000000000
+      internalID: 9021617340153989346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_8
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 776
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dd2320a065a2140800000000000000
+      internalID: 4695660162473712941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_9
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 759
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5394ef5859b1149c0800000000000000
+      internalID: -3944841469587732171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_10
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 762
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811118c85e187c110800000000000000
+      internalID: 1281135441914958104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_11
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 703
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b952a6ff7c1232000800000000000000
+      internalID: 9888767052227995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_12
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 741
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa664fa7aebcadb90800000000000000
+      internalID: -7216231244962175318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_13
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 716
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14c24334bc88f620800000000000000
+      internalID: 2808149073247519771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_14
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 731
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4252e47f413da4520800000000000000
+      internalID: 2687192214681822500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 557
+        width: 116
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f2f557af4267500800000000000000
+      internalID: 393542675571093308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_16
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 648
+        width: 61
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538c3b03ea56efbc0800000000000000
+      internalID: -3747446041109870539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_17
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 652
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3276269818b8c80800000000000000
+      internalID: -8319413459575430174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_18
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 604
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1dc9e69d335f0f0800000000000000
+      internalID: -1083903126356045376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_19
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 372
+        width: 74
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7efe8cee292abbc0800000000000000
+      internalID: -3766652856827969923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_20
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 530
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f8e37aa172faa10800000000000000
+      internalID: 1922798561339019024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_21
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 526
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff46f810e0317de0800000000000000
+      internalID: -1337233875302723594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_22
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 509
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41c12d196afd6100800000000000000
+      internalID: 103013695866650955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_23
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 108
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b724c0600a8a82be0800000000000000
+      internalID: -1501765070478359941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindboundHarpy_24
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 0
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d53be07441cc090800000000000000
+      internalID: -8013007341577085657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WindboundHarpy_0: 8911033726006077092
+      WindboundHarpy_1: 208043546849930170
+      WindboundHarpy_10: 1281135441914958104
+      WindboundHarpy_11: 9888767052227995
+      WindboundHarpy_12: -7216231244962175318
+      WindboundHarpy_13: 2808149073247519771
+      WindboundHarpy_14: 2687192214681822500
+      WindboundHarpy_15: 393542675571093308
+      WindboundHarpy_16: -3747446041109870539
+      WindboundHarpy_17: -8319413459575430174
+      WindboundHarpy_18: -1083903126356045376
+      WindboundHarpy_19: -3766652856827969923
+      WindboundHarpy_2: -4955837625863346969
+      WindboundHarpy_20: 1922798561339019024
+      WindboundHarpy_21: -1337233875302723594
+      WindboundHarpy_22: 103013695866650955
+      WindboundHarpy_23: -1501765070478359941
+      WindboundHarpy_24: -8013007341577085657
+      WindboundHarpy_3: -2240317920622686552
+      WindboundHarpy_4: 5342540173850919494
+      WindboundHarpy_5: 4191057107538631915
+      WindboundHarpy_6: 8233206211252951412
+      WindboundHarpy_7: 9021617340153989346
+      WindboundHarpy_8: 4695660162473712941
+      WindboundHarpy_9: -3944841469587732171
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

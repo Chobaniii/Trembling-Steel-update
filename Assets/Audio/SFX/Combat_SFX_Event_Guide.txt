@@ -1,0 +1,183 @@
+TREMBLING STEEL - COMBAT SFX EVENT GUIDE
+=======================================
+Assets/Audio/SFX/Combat/{Sword,EnemyAttacks,EnemyReactions,Boss}/   56 WAV files, 48 kHz, 16-bit PCM
+Mono: all Sword/, EnemyAttacks/, EnemyReactions/ clips. Stereo (wide): all Boss/ clips.
+
+WEIGHT HIERARCHY (by design): normal hits (armor/wraith) peak about -9 to -11 dBFS with light low end;
+heavy swing/door/boulder about -6 to -8 dBFS; boss hits and defeat about -3 dBFS, stereo, with strong sub (<150 Hz). Do not re-normalize; trim levels on mixer groups.
+
+UNITY SETUP
+- Mixer groups: SFX_Combat_Sword, SFX_Combat_Enemy, SFX_Combat_Boss under SFX master. Suggested: light compressor on SFX_Combat_Enemy; music ducks 3-6 dB on boss hits/defeat via sidechain.
+- Import (clips under ~1 s): Decompress On Load, PCM or ADPCM. Import (boss, armor death, wraith death, boulder, door): Compressed In Memory, Vorbis ~70.
+- Sample Rate Setting = Preserve. Force To Mono = off. Use pooled AudioSources with PlayOneShot; steal the oldest when the concurrency limit is hit.
+- No-repeat rule: remember lastIndex per group; pick Random.Range(0, n-1) and skip lastIndex.
+- Variation notes: each numbered clip is a different render (different pitch, timing, transient, material balance); do not pitch-shift beyond the listed ranges.
+
+EVENTS
+======
+
+SWORD_SWING
+------------------
+Files:    combat_sword_swing_01..05.wav (Sword/, 5 clips, 0.28-0.48s)
+Unity event: Player light/normal attack: animation event at swing start (the frame the blade starts moving)
+Volume:   0.75-0.85
+Pitch:    0.96-1.05
+Randomize: YES - 5 clips, shuffle-bag, never the same clip twice in a row
+Cooldown/limit: Limited by attack cooldown (min 0.15 s); max 1 concurrent - stop previous on new swing
+Spatialized: NO - 2D (spatialBlend 0), player-centred
+
+SWORD_HEAVY_SWING
+------------------------
+Files:    combat_sword_heavy_swing_01..03.wav (Sword/, 3 clips, 0.54-0.68s)
+Unity event: Player heavy attack: animation event at wind-up release
+Volume:   0.85-0.95
+Pitch:    0.95-1.03
+Randomize: YES - 3 clips, no immediate repeat
+Cooldown/limit: Heavy attack cooldown; max 1 concurrent
+Spatialized: NO - 2D (spatialBlend 0)
+
+SWORD_ARMOR_HIT
+----------------------
+Files:    combat_sword_armor_hit_01..05.wav (Sword/, 5 clips, 0.65-0.68s)
+Unity event: Player attack hitbox confirms damage on an enemy tagged Armored
+Volume:   0.8-0.9 (+ up to 0.1 by damage)
+Pitch:    0.93-1.07
+Randomize: YES - 5 clips, no immediate repeat
+Cooldown/limit: 0.06 s per target; max 3 concurrent hit sounds
+Spatialized: PARTIAL - spatialBlend 0.5 at hit point (2D pan by X), linear rolloff ~3-18 units
+
+SWORD_WRAITH_HIT
+-----------------------
+Files:    combat_sword_wraith_hit_01..04.wav (Sword/, 4 clips, 0.73-0.75s)
+Unity event: Player hitbox confirms damage on an enemy tagged Wraith/Spectral
+Volume:   0.75-0.85
+Pitch:    0.95-1.06
+Randomize: YES - 4 clips, no immediate repeat
+Cooldown/limit: 0.08 s per target; max 3 concurrent
+Spatialized: PARTIAL - spatialBlend 0.5 at hit point
+
+SWORD_DOOR_HIT
+---------------------
+Files:    combat_sword_door_hit_01..03.wav (Sword/, 3 clips, 0.65-0.71s)
+Unity event: Player hitbox hits a destructible/breakable castle door (each hit)
+Volume:   0.85-0.95
+Pitch:    0.95-1.05
+Randomize: YES - 3 clips, no immediate repeat
+Cooldown/limit: 0.15 s per door; max 2 concurrent
+Spatialized: PARTIAL - spatialBlend 0.6 at the door
+
+SWORD_BOULDER_SMASH
+--------------------------
+Files:    combat_sword_boulder_smash_01..03.wav (Sword/, 3 clips, 1.09-1.14s)
+Unity event: Player hit destroys a boulder (final breaking hit; use door/armor-style hit for non-final hits if desired)
+Volume:   0.95-1.0
+Pitch:    0.94-1.04
+Randomize: YES - 3 clips, no immediate repeat
+Cooldown/limit: 0.3 s per boulder; max 2 concurrent
+Spatialized: PARTIAL - spatialBlend 0.6 at the boulder
+
+ARMOR_STAGGER
+--------------------
+Files:    combat_armor_stagger_01..03.wav (EnemyReactions/, 3 clips, 0.54-0.57s)
+Unity event: Armored enemy enters Stagger/Hit-stun state
+Volume:   0.75-0.85
+Pitch:    0.95-1.06
+Randomize: YES - 3 clips, no immediate repeat
+Cooldown/limit: 0.2 s per enemy; max 3 concurrent
+Spatialized: PARTIAL - spatialBlend 0.6 at the enemy
+
+WRAITH_STAGGER
+---------------------
+Files:    combat_wraith_stagger_01..03.wav (EnemyReactions/, 3 clips, 0.81-0.82s)
+Unity event: Wraith enemy enters Stagger/Hit-stun state
+Volume:   0.7-0.8
+Pitch:    0.95-1.06
+Randomize: YES - 3 clips, no immediate repeat
+Cooldown/limit: 0.2 s per enemy; max 3 concurrent
+Spatialized: PARTIAL - spatialBlend 0.6 at the enemy
+
+ARMOR_DEATH
+------------------
+Files:    combat_armor_death_01..03.wav (EnemyReactions/, 3 clips, 1.35-1.40s)
+Unity event: Armored enemy HP <= 0 (death state entered)
+Volume:   0.9-1.0
+Pitch:    0.95-1.05
+Randomize: YES - 3 clips, no immediate repeat
+Cooldown/limit: One per enemy death; max 2 concurrent (steal oldest)
+Spatialized: PARTIAL - spatialBlend 0.6 at the enemy
+
+WRAITH_DEATH
+-------------------
+Files:    combat_wraith_death_01..03.wav (EnemyReactions/, 3 clips, 1.55-1.56s)
+Unity event: Wraith enemy HP <= 0 (dissolve/death state entered)
+Volume:   0.8-0.9
+Pitch:    0.95-1.05
+Randomize: YES - 3 clips, no immediate repeat
+Cooldown/limit: One per enemy death; max 2 concurrent
+Spatialized: PARTIAL - spatialBlend 0.6 at the enemy
+
+BOSS_HIT
+---------------
+Files:    combat_boss_hit_01..04.wav (Boss/, 4 clips, 1.33-1.36s)
+Unity event: Player hitbox confirms damage on the boss (non-lethal hit)
+Volume:   0.95-1.0
+Pitch:    0.95-1.03
+Randomize: YES - 4 clips, no immediate repeat
+Cooldown/limit: 0.1 s; max 2 concurrent. Stereo clip: keep spatialBlend low to preserve width
+Spatialized: LOW - spatialBlend 0-0.3 (stereo, width is intentional)
+
+BOSS_STAGGER
+-------------------
+Files:    combat_boss_stagger_01..03.wav (Boss/, 3 clips, 1.34-1.37s)
+Unity event: Boss enters Stagger / poise-break state
+Volume:   1.0
+Pitch:    0.96-1.04
+Randomize: YES - 3 clips, no immediate repeat
+Cooldown/limit: Once per stagger (min 1.0 s apart); max 1 concurrent
+Spatialized: LOW - spatialBlend 0-0.3 (stereo)
+
+BOSS_DEFEAT
+------------------
+Files:    combat_boss_defeat_01..02.wav (Boss/, 2 clips, 2.35-2.40s)
+Unity event: Boss HP <= 0 (final defeat impact on the killing blow / collapse frame). Duck music -6 dB for 2 s, stop other combat one-shots
+Volume:   1.0
+Pitch:    0.97-1.0 (keep low; variations differ by pitch already)
+Randomize: YES - 2 clips, pick randomly (or per boss)
+Cooldown/limit: Once per boss; max 1
+Spatialized: NO - 2D (spatialBlend 0), stereo
+
+ENEMY_ATTACK_PREP
+------------------------
+Files:    combat_enemy_attack_prep_01..04.wav (EnemyAttacks/, 4 clips, 0.62-0.62s)
+Unity event: Enemy wind-up/telegraph animation event, starts exactly at wind-up start. The terminal accent tick lands at ~0.56 s, so align attack damage frame to ~0.6 s after play (or time-stretch via AudioSource.pitch only if the wind-up length is kept within +-10%)
+Volume:   0.8-0.9 (must stay audible over music/ambience)
+Pitch:    0.97-1.03 (keep tight so the cue stays recognizable)
+Randomize: YES - 4 clips (one per enemy archetype is recommended: 1 creak/armored, 2 hollow/wraith, 3 rattle/heavy, 4 blade); otherwise random without repeat
+Cooldown/limit: One per attack; max 2 concurrent from different enemies
+Spatialized: YES - spatialBlend 0.8, so the player can hear the direction of the threat
+
+ENEMY_ATTACK_SWING
+-------------------------
+Files:    combat_enemy_attack_swing_01..04.wav (EnemyAttacks/, 4 clips, 0.37-0.59s)
+Unity event: Enemy attack active frames (weapon starts moving). Types: 01 blade, 02 club/mace, 03 claw, 04 heavy axe
+Volume:   0.8-0.9
+Pitch:    0.96-1.05
+Randomize: Use the type that matches the enemy weapon; otherwise random, no immediate repeat
+Cooldown/limit: Per-attack; max 2 concurrent
+Spatialized: YES - spatialBlend 0.8
+
+ENEMY_ATTACK_IMPACT
+--------------------------
+Files:    combat_enemy_attack_impact_01..04.wav (EnemyAttacks/, 4 clips, 0.48-0.66s)
+Unity event: Enemy hitbox connects with the player (damage applied). Types: 01 slash, 02 blunt, 03 claw, 04 crush (use 04 for heavy/boss attacks)
+Volume:   0.95-1.0
+Pitch:    0.96-1.04
+Randomize: Pick by attack type; otherwise random, no immediate repeat
+Cooldown/limit: 0.3 s (i-frame window); max 1 concurrent
+Spatialized: NO - 2D (spatialBlend 0); target is the player. Play together with the player hurt sound
+
+BUILD NOTES
+-----------
+- Generated deterministically by Tools/SFX/generate_combat_sfx.py (seed per file in Combat_SFX_Manifest.csv). QA: Tools/SFX/check_combat_sfx.py -> Combat_SFX_QA_Report.csv.
+- Soundbox/Mirli and Earshot were unavailable offline: all textures (metal, stone, spectral, heavy impacts) are local procedural synthesis. Items marked 'placeholder' in the manifest should be audition-approved or replaced with recorded/AI-generated sources before release.
+- Measurements do not replace human listening.

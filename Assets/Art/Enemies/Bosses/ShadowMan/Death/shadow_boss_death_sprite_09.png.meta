@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 1c4e1a6b9f82a4539a82344f438bb1e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6303261085311167414
+    second: shadow_boss_death_sprite_09_0
+  - first:
+      213: 5314463850538920025
+    second: shadow_boss_death_sprite_09_1
+  - first:
+      213: -2021533488259149826
+    second: shadow_boss_death_sprite_09_2
+  - first:
+      213: 8989670475121063924
+    second: shadow_boss_death_sprite_09_3
+  - first:
+      213: 6086022550191038472
+    second: shadow_boss_death_sprite_09_4
+  - first:
+      213: 2461463575837567197
+    second: shadow_boss_death_sprite_09_5
+  - first:
+      213: 7896819224004406358
+    second: shadow_boss_death_sprite_09_6
+  - first:
+      213: 841876320671951921
+    second: shadow_boss_death_sprite_09_7
+  - first:
+      213: 7562012215016074038
+    second: shadow_boss_death_sprite_09_8
+  - first:
+      213: 4598474317932476389
+    second: shadow_boss_death_sprite_09_9
+  - first:
+      213: -935172012842816793
+    second: shadow_boss_death_sprite_09_10
+  - first:
+      213: -3840758438038182592
+    second: shadow_boss_death_sprite_09_11
+  - first:
+      213: -1110558177099738788
+    second: shadow_boss_death_sprite_09_12
+  - first:
+      213: 4806411729134190113
+    second: shadow_boss_death_sprite_09_13
+  - first:
+      213: 6956919556238944922
+    second: shadow_boss_death_sprite_09_14
+  - first:
+      213: -4079626119207453520
+    second: shadow_boss_death_sprite_09_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_0
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 429
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbe38c9f8ea97750800000000000000
+      internalID: 6303261085311167414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_1
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 204
+        width: 347
+        height: 592
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958e60ff6b4c0c940800000000000000
+      internalID: 5314463850538920025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_2
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 434
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effc1c2c00212f3e0800000000000000
+      internalID: -2021533488259149826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_3
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 369
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f77865faa9b1cc70800000000000000
+      internalID: 8989670475121063924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_4
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 404
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8006727a345e57450800000000000000
+      internalID: 6086022550191038472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_5
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 369
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd86c51b410e82220800000000000000
+      internalID: 2461463575837567197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_6
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 344
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c224ebe33279d60800000000000000
+      internalID: 7896819224004406358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_7
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 314
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ce67e9d02feab00800000000000000
+      internalID: 841876320671951921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_8
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 189
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ba2375b0aa1f860800000000000000
+      internalID: 7562012215016074038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_9
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 149
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e73f15470011df30800000000000000
+      internalID: 4598474317932476389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_10
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 139
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eaed92520a9503f0800000000000000
+      internalID: -935172012842816793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_11
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 159
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04566a0cc82e2bac0800000000000000
+      internalID: -3840758438038182592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_12
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 124
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51909fc8318690f0800000000000000
+      internalID: -1110558177099738788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_13
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 99
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e705f800ec3b240800000000000000
+      internalID: 4806411729134190113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_14
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 109
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a27902a71fb8060800000000000000
+      internalID: 6956919556238944922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shadow_boss_death_sprite_09_15
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 94
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bcfb3cc8a14267c0800000000000000
+      internalID: -4079626119207453520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shadow_boss_death_sprite_09_0: 6303261085311167414
+      shadow_boss_death_sprite_09_1: 5314463850538920025
+      shadow_boss_death_sprite_09_10: -935172012842816793
+      shadow_boss_death_sprite_09_11: -3840758438038182592
+      shadow_boss_death_sprite_09_12: -1110558177099738788
+      shadow_boss_death_sprite_09_13: 4806411729134190113
+      shadow_boss_death_sprite_09_14: 6956919556238944922
+      shadow_boss_death_sprite_09_15: -4079626119207453520
+      shadow_boss_death_sprite_09_2: -2021533488259149826
+      shadow_boss_death_sprite_09_3: 8989670475121063924
+      shadow_boss_death_sprite_09_4: 6086022550191038472
+      shadow_boss_death_sprite_09_5: 2461463575837567197
+      shadow_boss_death_sprite_09_6: 7896819224004406358
+      shadow_boss_death_sprite_09_7: 841876320671951921
+      shadow_boss_death_sprite_09_8: 7562012215016074038
+      shadow_boss_death_sprite_09_9: 4598474317932476389
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

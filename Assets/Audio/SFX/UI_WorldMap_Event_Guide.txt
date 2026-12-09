@@ -1,0 +1,274 @@
+TREMBLING STEEL - UI & WORLD-MAP SFX EVENT GUIDE
+================================================
+Assets/Audio/SFX/{UI/{Menu,Options,Popup}, WorldMap}/   26 WAV files, 48 kHz, 16-bit PCM. All one-shots are mono; map_ambience_loop.wav is a stereo 8 s seamless loop.
+
+RECOMMENDED UNITY IMPORT SETTINGS
+---------------------------------
+- UI one-shots (every file except the ambience loop): Load Type = Decompress On Load, Compression Format = PCM (lowest latency for tiny clips) or ADPCM, Preload Audio Data = on, Load In Background = off, Sample Rate Setting = Preserve Sample Rate, Force To Mono = off (already mono).
+- Longer UI/transition clips (ui_scene_transition, map_finale_reveal): Decompress On Load, ADPCM or Vorbis ~70 is fine.
+- map_ambience_loop: Load Type = Compressed In Memory, Compression = Vorbis quality ~70 (or ADPCM/PCM if a gap is audible at the seam on a target platform); AudioSource.loop = true; no loop markers needed (whole file = loop, start 0 s, end 8.000 s = sample 384000).
+- AudioSources: dedicated pooled 2D sources on a UI mixer group (SFX_UI) and one for the map (SFX_Map); Play via PlayOneShot. Set the group's AudioMixer to 'Ignore Listener Pause' if UI must work while the game is paused (and use unscaled time for cooldowns).
+- Levels are authored quiet and relative: hover -22 dBFS peak, select/back/error -17..-19, confirm/enter/cleared -13..-14; map footsteps -26. Do not re-normalize; adjust mixer groups instead.
+- Variation sets: hover x3 and map footsteps x4: shuffle-bag, never the same clip twice in a row.
+- Cooldowns are per-sound (global) unless stated; use Time.unscaledTime for UI.
+
+EVENTS
+======
+
+UI_MENU_HOVER
+-------------
+Files:         ui_menu_hover_01..03.wav (3 clips)   [UI/Menu/, 0.12-0.16 s, mono]
+Unity event:   Button/selectable OnPointerEnter / navigation focus change (EventSystem selection moved)
+Volume:        0.5
+Loops:         No
+Pitch range:   0.97-1.03 (+ random clip of 3, shuffle-bag, no immediate repeat)
+Overlap:       Yes, max 2 (fast cursor sweeps)
+Cooldown:      0.05 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_MENU_SELECT
+--------------
+Files:         ui_menu_select.wav   [UI/Menu/, 0.25-0.25 s, mono]
+Unity event:   Button OnPointerDown / navigation Submit pressed (button is pressed but not yet confirmed)
+Volume:        0.7
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No (restart)
+Cooldown:      0.08 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_MENU_CONFIRM
+---------------
+Files:         ui_menu_confirm.wav   [UI/Menu/, 0.55-0.55 s, mono]
+Unity event:   Confirming a choice (Start, Continue, Apply, Yes): OnClick of confirm buttons
+Volume:        0.8
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No
+Cooldown:      0.2 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_MENU_BACK
+------------
+Files:         ui_menu_back.wav   [UI/Menu/, 0.22-0.22 s, mono]
+Unity event:   Back/Cancel button or Cancel input (Esc / B)
+Volume:        0.7
+Loops:         No
+Pitch range:   0.97-1.03
+Overlap:       No
+Cooldown:      0.15 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_MENU_DISABLED
+----------------
+Files:         ui_menu_disabled.wav   [UI/Menu/, 0.21-0.21 s, mono]
+Unity event:   Click/submit on a disabled or locked menu item (Selectable.interactable == false)
+Volume:        0.7
+Loops:         No
+Pitch range:   0.97-1.03
+Overlap:       No
+Cooldown:      0.25 s (avoid spam when the key is held)
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_MENU_ERROR
+-------------
+Files:         ui_menu_error.wav   [UI/Menu/, 0.44-0.44 s, mono]
+Unity event:   Invalid selection / validation failure (e.g. cannot apply, no save slot)
+Volume:        0.7
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No
+Cooldown:      0.4 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_SCENE_TRANSITION
+-------------------
+Files:         ui_scene_transition.wav   [UI/Menu/, 1.07-1.07 s, mono]
+Unity event:   Scene load/transition start (fade-out begins), including menu <-> world map <-> level; play once per transition
+Volume:        0.8
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No
+Cooldown:      once per transition (>= 1.2 s)
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_OPTIONS_OPEN
+---------------
+Files:         ui_options_open.wav   [UI/Options/, 0.42-0.42 s, mono]
+Unity event:   Options menu/panel opened (panel SetActive(true) / open animation start)
+Volume:        0.75
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No
+Cooldown:      0.3 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_OPTIONS_CLOSE
+----------------
+Files:         ui_options_close.wav   [UI/Options/, 0.30-0.30 s, mono]
+Unity event:   Options menu/panel closed
+Volume:        0.7
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No
+Cooldown:      0.3 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_OPTIONS_SLIDER
+-----------------
+Files:         ui_options_slider.wav   [UI/Options/, 0.07-0.07 s, mono]
+Unity event:   Slider.onValueChanged while dragging (volume slider): play on every ~5% step, not every frame; map slider value to pitch 0.85-1.2
+Volume:        0.4
+Loops:         No
+Pitch range:   0.85-1.2 (by slider value; optional +-2% jitter)
+Overlap:       No (restart; use one dedicated AudioSource)
+Cooldown:      0.05 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_LEVEL_POPUP_OPEN
+-------------------
+Files:         ui_level_popup_open.wav   [UI/Popup/, 0.50-0.50 s, mono]
+Unity event:   Level info popup opens (node interaction accepted, popup animation start)
+Volume:        0.75
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No
+Cooldown:      0.3 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_LEVEL_POPUP_CLOSE
+--------------------
+Files:         ui_level_popup_close.wav   [UI/Popup/, 0.30-0.30 s, mono]
+Unity event:   Level info popup closes (Cancel/Back or click outside)
+Volume:        0.7
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No
+Cooldown:      0.3 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+MAP_FOOTSTEP
+------------
+Files:         map_footstep_01..04.wav (4 clips)   [WorldMap/, 0.24-0.24 s, mono]
+Unity event:   World-map player footstep animation event (every step while walking between nodes); 4 clips, shuffle-bag
+Volume:        0.35-0.45 (map is softer than combat)
+Loops:         No
+Pitch range:   0.95-1.05
+Overlap:       Yes, max 2
+Cooldown:      min 0.2 s
+Spatialized:   No - 2D, or spatialBlend <= 0.2 at the map avatar
+Import:        Decompress On Load / PCM, preload on
+
+MAP_NODE_HOVER
+--------------
+Files:         map_node_hover.wav   [WorldMap/, 0.22-0.22 s, mono]
+Unity event:   Map cursor/avatar enters a level node's trigger (hover / focus)
+Volume:        0.45
+Loops:         No
+Pitch range:   0.97-1.03
+Overlap:       Yes, max 2
+Cooldown:      0.1 s per node
+Spatialized:   No - 2D UI sound (spatialBlend 0) (or spatialBlend 0.3 at the node)
+Import:        Decompress On Load / PCM, preload on
+
+MAP_NODE_INTERACT
+-----------------
+Files:         map_node_interact.wav   [WorldMap/, 0.40-0.40 s, mono]
+Unity event:   Player presses Interact/Submit on an unlocked level node (before the popup opens)
+Volume:        0.75
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No
+Cooldown:      0.2 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+UI_LEVEL_LOCKED
+---------------
+Files:         ui_level_locked.wav   [WorldMap/, 0.28-0.28 s, mono]
+Unity event:   Player presses Interact/Submit on a locked level node
+Volume:        0.7
+Loops:         No
+Pitch range:   0.97-1.03
+Overlap:       No
+Cooldown:      0.4 s (avoid spam when the key is held)
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+MAP_NODE_UNLOCKED
+-----------------
+Files:         map_node_unlocked.wav   [WorldMap/, 0.66-0.66 s, mono]
+Unity event:   A level node changes locked -> unlocked (unlock animation start); play with the node's lock animation
+Volume:        0.8
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       Yes, max 2 (multiple nodes unlocking at once; stagger by 0.15 s)
+Cooldown:      0.3 s
+Spatialized:   Optional: spatialBlend 0.4 at the node, otherwise 2D
+Import:        Decompress On Load / PCM, preload on
+
+MAP_NODE_CLEARED
+----------------
+Files:         map_node_cleared.wav   [WorldMap/, 0.66-0.66 s, mono]
+Unity event:   A level node is marked cleared (stamp/seal animation frame)
+Volume:        0.8
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       Yes, max 2
+Cooldown:      0.3 s
+Spatialized:   Optional: spatialBlend 0.4 at the node, otherwise 2D
+Import:        Decompress On Load / PCM, preload on
+
+UI_LEVEL_ENTER
+--------------
+Files:         ui_level_enter.wav   [WorldMap/, 0.65-0.65 s, mono]
+Unity event:   Enter-level confirmation (Start/Enter pressed in the level popup, just before the scene transition)
+Volume:        0.85
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No
+Cooldown:      0.5 s
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+MAP_AMBIENCE_LOOP
+-----------------
+Files:         map_ambience_loop.wav   [WorldMap/, 8.00-8.00 s, stereo]
+Unity event:   World-map scene active (start with the scene, 2D), and/or while the map avatar is moving: fade the loop volume 0 -> 1 over 0.4 s when moving, 1 -> 0.4 when idle
+Volume:        0.4 idle - 0.6 moving
+Loops:         YES - seamless loop (8.000 s)
+Pitch range:   1.0 (do not pitch loops)
+Overlap:       No - one instance
+Cooldown:      none (state-driven)
+Spatialized:   No - 2D UI sound (spatialBlend 0) (stereo, as authored)
+Import:        Compressed In Memory / Vorbis 70, loop = true
+
+MAP_FINALE_REVEAL
+-----------------
+Files:         map_finale_reveal.wav   [WorldMap/, 1.24-1.24 s, mono]
+Unity event:   Finale map reveal (final area/path becomes visible on the map): simple gameplay transition, play at reveal start; not a cinematic cue
+Volume:        0.8
+Loops:         No
+Pitch range:   0.98-1.02
+Overlap:       No
+Cooldown:      once per reveal
+Spatialized:   No - 2D UI sound (spatialBlend 0)
+Import:        Decompress On Load / PCM, preload on
+
+BUILD NOTES
+-----------
+- Generated deterministically by Tools/SFX/generate_ui_worldmap_sfx.py (seeds in UI_WorldMap_Manifest.csv); QA: Tools/SFX/check_ui_worldmap_sfx.py -> UI_WorldMap_QA_Report.csv.
+- Soundbox/Mirli and Earshot were unavailable offline: wood, parchment, muted metal and bell textures are local procedural synthesis (all marked placeholder in the manifest). Replace with recordings if you want more realism.
+- Measurements do not replace human listening.

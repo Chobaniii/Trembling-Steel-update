@@ -1,0 +1,36 @@
+# Unity regenerates these folders; never commit them.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Code editor files (Unity regenerates the project files on open)
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Built games and crash reports
+*.apk
+*.aab
+*.app
+*.exe
+sysinfo.txt
+crashlytics-build.properties
+
+# macOS
+.DS_Store

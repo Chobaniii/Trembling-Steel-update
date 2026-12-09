@@ -1,0 +1,207 @@
+TREMBLING STEEL - PLAYER SFX EVENT GUIDE
+=======================================
+Assets/Audio/SFX/Player/{Footsteps,Movement,Combat,Condition}/   57 WAV files, 48 kHz, 16-bit PCM
+Mono: footsteps, movement, combat, hurt, power_empty (spatialBlend 0 recommended).
+Stereo: player_death, player_respawn, player_checkpoint, player_goal (stereo hall tail).
+
+GENERAL UNITY SETUP
+- Mixer groups: SFX_Player_Foley, SFX_Player_Move, SFX_Player_Combat, SFX_Player_Combat_Ambient, SFX_Player_Condition under an SFX master.
+- Import (short one-shots under ~1 s, footsteps/jump/swings): Load Type = Decompress On Load, Compression = PCM or ADPCM, Preload Audio Data on, Load In Background off.
+- Import (death, respawn, checkpoint, goal, heavy landing, heavy double swing, sword draw): Compressed In Memory, Vorbis quality ~70.
+- Sample Rate Setting = Preserve Sample Rate. Force To Mono = off (files are already mono where intended).
+- Use AudioSource.PlayOneShot from a pooled source (4-8 sources for the player); do not instantiate per event.
+- No-repeat rule for variation banks: store lastIndex; pick Random.Range(0, n-1) and skip lastIndex.
+- Levels are mixed relative: footsteps are intentionally quiet (peak -16..-24 dBFS), condition/impact sounds loud. Adjust with mixer groups, not by re-normalizing files.
+- Suggested ducking: music -4 to -6 dB on death, -3 dB on goal.
+
+EVENTS
+======
+
+FOOTSTEPS - Battlefield stone
+-----------------------------
+Files:   player_footstep_stone_01..05.wav
+Trigger: Animation event on foot-contact frames while grounded and running/walking on tag/physics-material Surface_BattlefieldStone
+Playback: PlayOneShot, 2D (spatialBlend 0), mixer group SFX_Player_Foley, volume 0.8-0.9, pitch 0.96-1.04 random per step, min interval 0.12 s per AudioSource, priority 140.
+Randomize: YES - pick a random clip of the 5, never the same index twice in a row (keep last index; re-roll on match). Optionally avoid the last 2 played. Keep the +-4% pitch jitter.
+
+FOOTSTEPS - Forest grass
+------------------------
+Files:   player_footstep_grass_01..05.wav
+Trigger: Same foot-contact event on Surface_ForestGrass
+Playback: PlayOneShot, 2D (spatialBlend 0), mixer group SFX_Player_Foley, volume 0.9-1.0 (naturally quieter), pitch 0.96-1.04 random per step, min interval 0.12 s per AudioSource, priority 140.
+Randomize: YES - pick a random clip of the 5, never the same index twice in a row (keep last index; re-roll on match). Optionally avoid the last 2 played. Keep the +-4% pitch jitter.
+
+FOOTSTEPS - Ice
+---------------
+Files:   player_footstep_ice_01..05.wav
+Trigger: Same foot-contact event on Surface_Ice (also fire on slide-start if the player is moving fast)
+Playback: PlayOneShot, 2D (spatialBlend 0), mixer group SFX_Player_Foley, volume 0.8-0.9, pitch 0.96-1.04 random per step, min interval 0.12 s per AudioSource, priority 140.
+Randomize: YES - pick a random clip of the 5, never the same index twice in a row (keep last index; re-roll on match). Optionally avoid the last 2 played. Keep the +-4% pitch jitter.
+
+FOOTSTEPS - Castle stone
+------------------------
+Files:   player_footstep_castle_01..05.wav
+Trigger: Same foot-contact event on Surface_CastleStone
+Playback: PlayOneShot, 2D (spatialBlend 0), mixer group SFX_Player_Foley, volume 0.8-0.9, pitch 0.96-1.04 random per step, min interval 0.12 s per AudioSource, priority 140.
+Randomize: YES - pick a random clip of the 5, never the same index twice in a row (keep last index; re-roll on match). Optionally avoid the last 2 played. Keep the +-4% pitch jitter.
+
+FOOTSTEPS - Lava rock
+---------------------
+Files:   player_footstep_lava_01..05.wav
+Trigger: Same foot-contact event on Surface_LavaRock
+Playback: PlayOneShot, 2D (spatialBlend 0), mixer group SFX_Player_Foley, volume 0.8-0.9, pitch 0.96-1.04 random per step, min interval 0.12 s per AudioSource, priority 140.
+Randomize: YES - pick a random clip of the 5, never the same index twice in a row (keep last index; re-roll on match). Optionally avoid the last 2 played. Keep the +-4% pitch jitter.
+
+FOOTSTEPS - Cloud / floating platform
+-------------------------------------
+Files:   player_footstep_cloud_01..05.wav
+Trigger: Same foot-contact event on Surface_CloudPlatform (moving or fading platforms)
+Playback: PlayOneShot, 2D (spatialBlend 0), mixer group SFX_Player_Foley, volume 0.9-1.0, pitch 0.96-1.04 random per step, min interval 0.12 s per AudioSource, priority 140.
+Randomize: YES - pick a random clip of the 5, never the same index twice in a row (keep last index; re-roll on match). Optionally avoid the last 2 played. Keep the +-4% pitch jitter.
+
+JUMP
+----
+Files:   player_jump.wav (0.28s)
+Trigger: Player jump state entered (grounded -> rising), on the frame the impulse is applied
+Playback: PlayOneShot, 2D, SFX_Player_Move, volume 0.85, pitch 0.97-1.03, no cooldown (gate by state change).
+Randomize: Single file; use pitch jitter only.
+
+SHORT JUMP
+----------
+Files:   player_jump_short.wav (0.18s)
+Trigger: Low/tap jump (button released early / reduced-height jump) or small hops, coyote re-jump
+Playback: PlayOneShot, 2D, SFX_Player_Move, volume 0.8, pitch 0.97-1.05. Do not play together with player_jump.wav.
+Randomize: Single file; pitch jitter only.
+
+NORMAL LANDING
+--------------
+Files:   player_land_normal.wav (0.577s)
+Trigger: Grounded transition after airtime > 0.15 s with fall speed below the heavy threshold, on non-ice surfaces
+Playback: PlayOneShot, 2D, SFX_Player_Move, volume 0.7 + 0.3 * normalized fall speed, pitch 0.95-1.05. Suppress the footstep for 0.1 s after landing.
+Randomize: Single file; pitch + volume scaling by fall speed.
+
+HEAVY LANDING
+-------------
+Files:   player_land_heavy.wav (1.18s)
+Trigger: Grounded transition when fall speed/height exceeds the heavy threshold (suggest > 12 u/s or > 4 tiles), also after ground-pound if added
+Playback: PlayOneShot, 2D, SFX_Player_Move, volume 1.0, pitch 0.92-1.0 (lower = heavier), priority 100. Optional camera shake in sync with the sub thump.
+Randomize: Single file; small pitch jitter.
+
+ICE LANDING
+-----------
+Files:   player_land_ice.wav (0.778s)
+Trigger: Grounded transition on Surface_Ice (replaces normal/heavy landing for that surface; use heavy landing layered at 0.5 volume for very large falls)
+Playback: PlayOneShot, 2D, SFX_Player_Move, volume 0.8, pitch 0.96-1.04.
+Randomize: Single file; pitch jitter.
+
+MUSHROOM BOUNCE
+---------------
+Files:   player_bounce_mushroom.wav (0.636s)
+Trigger: Player collides with a bounce-pad/mushroom trigger from above and the bounce impulse is applied
+Playback: PlayOneShot, 2D (or spatialBlend 0.3 if the pad is off-center), SFX_Player_Move, volume 0.85, pitch 0.95-1.08 scaled with bounce strength. Do not also play jump/landing.
+Randomize: Single file; pitch scaled by bounce strength.
+
+WIND LAUNCH
+-----------
+Files:   player_launch_wind.wav (0.95s)
+Trigger: Player enters a sustained wind updraft / wind-launch volume and the launch begins
+Playback: PlayOneShot, 2D, SFX_Player_Move, volume 0.8, pitch 1.0. Cooldown 0.5 s per volume. Duck footsteps 3 dB while airborne.
+Randomize: Single file; do not pitch-shift more than +-3%.
+
+AIR-GUST LAUNCH
+---------------
+Files:   player_launch_airgust.wav (0.6s)
+Trigger: Instant gust vent / air-burst launcher triggers
+Playback: PlayOneShot, 2D, SFX_Player_Move, volume 0.85, pitch 0.96-1.06. Cooldown 0.2 s.
+Randomize: Single file; pitch jitter.
+
+SWORD SWING (normal)
+--------------------
+Files:   player_sword_swing_01..04.wav
+Trigger: Attack input -> attack animation 'swing start' event (the frame the blade begins to move), light/normal attack
+Playback: PlayOneShot, 2D, SFX_Player_Combat, volume 0.85, pitch 0.96-1.04, priority 90. Gate by attack cooldown, never overlap two swings (stop previous if combo restarts).
+Randomize: YES - random of 4, no repeat of the previous index. For combos, prefer cycling a shuffled order so the same clip never plays consecutively.
+
+HEAVY DOUBLE SWING
+------------------
+Files:   player_sword_heavy_double_01..03.wav
+Trigger: Heavy attack input -> animation event at the start of the first swing. The clip already contains both swings (~0.4 s apart); align the second strike animation to ~0.40-0.47 s (see the manifest for each clip's gap), or trim/split if the animation timing differs
+Playback: PlayOneShot, 2D, SFX_Player_Combat, volume 0.95, pitch 0.97-1.02, priority 80.
+Randomize: YES - random of 3, no immediate repeat. Match animation speed to the clip gap (listed in manifest parameters).
+
+SWORD DRAW
+----------
+Files:   player_sword_draw.wav (1.351s)
+Trigger: Weapon equip / sheath -> draw animation 'draw' event; checkpoint of final click at ~0.56 s should match the blade fully out
+Playback: PlayOneShot, 2D, SFX_Player_Combat, volume 0.8, pitch 0.98-1.02.
+Randomize: Single file.
+
+BLADE SWITCH
+------------
+Files:   player_sword_switch.wav (0.529s)
+Trigger: Player changes between blades / weapon types (switch input)
+Playback: PlayOneShot, 2D, SFX_Player_Combat, volume 0.8, pitch 0.97-1.03. Cooldown = switch animation length.
+Randomize: Single file; pitch jitter.
+
+SWORD MOVEMENT - RUNNING
+------------------------
+Files:   player_sword_move_run.wav (0.32s)
+Trigger: Every second foot-contact event while running with a blade equipped (about once per stride pair), offset +0.03 s after the footstep
+Playback: PlayOneShot, 2D, SFX_Player_Combat_Ambient, volume 0.4-0.6 scaled with run speed, pitch 0.95-1.05. Mute while walking slowly or when sheathed.
+Randomize: Single file; randomize pitch, volume (+-15%) and skip ~25% of events so it never sounds mechanical.
+
+SWORD MOVEMENT - AIRBORNE
+-------------------------
+Files:   player_sword_move_air.wav (0.497s)
+Trigger: Player becomes airborne (after jump or fall start) with a blade equipped, after a 0.05 s delay so it follows the jump sound
+Playback: PlayOneShot, 2D, SFX_Player_Combat_Ambient, volume 0.5, pitch 0.95-1.05. At most once per air period.
+Randomize: Single file; pitch jitter.
+
+PLAYER HURT
+-----------
+Files:   player_hurt_01..03.wav
+Trigger: Player takes damage (HP decreases, not lethal), on the hit frame
+Playback: PlayOneShot, 2D, SFX_Player_Condition, volume 0.9, pitch 0.97-1.03, priority 60. Cooldown 0.25 s (invulnerability window).
+Randomize: YES - random of 3, no immediate repeat. NOTE: non-vocal impact; layer a grunt/voice sound later if desired.
+
+PLAYER DEATH
+------------
+Files:   player_death.wav (2.623s)
+Trigger: Player HP reaches 0 (death state entered). Duck music/ambience 4-6 dB for 2 s
+Playback: PlayOneShot, 2D, SFX_Player_Condition, volume 1.0, priority 20 (highest). Stop swing/footstep one-shots on death.
+Randomize: Single file.
+
+RESPAWN
+-------
+Files:   player_respawn.wav (2.47s)
+Trigger: Player re-spawns at the last checkpoint (on fade-in / spawn animation start)
+Playback: PlayOneShot, 2D, SFX_Player_Condition, volume 0.85, priority 30. Delay 0.1 s after screen fade starts.
+Randomize: Single file.
+
+CHECKPOINT ACTIVATED
+--------------------
+Files:   player_checkpoint.wav (3.153s)
+Trigger: Player touches a new, not-yet-active checkpoint trigger (once per checkpoint)
+Playback: PlayOneShot, spatialBlend 0.4 at the checkpoint position (or 2D), SFX_Player_Condition, volume 0.8, priority 40.
+Randomize: Single file; trigger only once per checkpoint.
+
+GOAL REACHED
+------------
+Files:   player_goal.wav (4.698s)
+Trigger: Player enters the level-exit / goal trigger. Duck music 3 dB, stop other player one-shots
+Playback: PlayOneShot, 2D, SFX_Player_Condition, volume 0.9, priority 20.
+Randomize: Single file.
+
+POWER METER EMPTY
+-----------------
+Files:   player_power_empty.wav (0.816s)
+Trigger: Power/energy meter reaches 0, or the player tries to use a power ability with an empty meter
+Playback: PlayOneShot, 2D, SFX_Player_Condition, volume 0.7, pitch 0.97-1.03. Cooldown 1.0 s to avoid spam when the player holds the ability key.
+Randomize: Single file; pitch jitter.
+
+BUILD NOTES
+-----------
+- Generated deterministically by Tools/SFX/generate_player_sfx.py (seeds per file in Player_SFX_Manifest.csv). Technical QA by Tools/SFX/check_player_sfx.py -> Player_SFX_QA_Report.csv.
+- Soundbox/Mirli, Earshot, PlinkFX/sfx-skill upstream repos were unavailable offline; all textures (stone, grass, ice, metal, wind) are local DSP synthesis, not AI/recorded Foley.
+- player_footstep_stone_04.wav was reseeded after QA found it too similar to stone_03. Stone footstep recipe widened after QA; footsteps loudness-matched by active RMS.
+- Measurements do not replace listening review; see the list of sounds needing human approval.
